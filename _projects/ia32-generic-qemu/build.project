@@ -21,7 +21,7 @@ export BUSYBOX_CONFIG="${PROJECT_PATH}/busybox_config"
 #
 # Ports configuration - additional to the one from _targets
 #
-export PORTS_MBEDTLS=y
+export PORTS_MBEDTLS=n
 export PORTS_AZURE_SDK=n # FIXME: requires port to macos
 if [ "$LONG_TEST" = "y" ]; then
 	export PORTS_COREMARK_PRO=y
